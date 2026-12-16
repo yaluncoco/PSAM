@@ -1,0 +1,17 @@
+[project]
+name = "psam"
+version = "1.7.2"
+description = "Universal & Forest 3D Point Cloud Interactive Auto-Labeling Desktop Software"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<2.3",
+    "scipy>=1.13",
+    "laspy[lazrs]>=2.5",
+    "shapely>=2.0.6,<3",
+    "h5py>=3.11",
+    "PyQt6>=6.7",
+    "PyOpenGL>=3.1.7",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
